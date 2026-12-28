@@ -1,5 +1,9 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <catalogue id="a100-0001-0000-0000" name="The Ash Wolves" revision="1" battleScribeVersion="2.03" authorName="Ash Wolves Homebrew" library="false" gameSystemId="a000-0000-0000-0001" gameSystemRevision="1" type="catalogue" xmlns="http://www.battlescribe.net/schema/catalogueSchema">
+<catalogueLinks>
+<catalogueLink id="a100-0002-0000-0000" name="Ash Wolves - Units A" targetId="a200-0001-0000-0000" type="catalogue" importRootEntries="true"/>
+<catalogueLink id="a100-0003-0000-0000" name="Ash Wolves - Units B" targetId="a300-0001-0000-0000" type="catalogue" importRootEntries="true"/>
+</catalogueLinks>
 <selectionEntries>
 <selectionEntry id="a101-0001-0000-0000" name="Kristoff Halyburdan (Chapter Master)" hidden="false" collective="false" import="true" type="unit">
 <categoryLinks><categoryLink id="a101-0030-0000-0000" name="Characters" hidden="false" targetId="a000-0021-0000-0000" primary="true"/></categoryLinks>
